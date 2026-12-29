@@ -13,14 +13,14 @@
 
 I'm an IT Support Engineer: I solve IT problems and help people get back to work. At home, I'm building out my smart home with my own server.
 
-| | |
-|---|---|
-| **At work** | Service desk, Windows 11 rollout, IT training for employees |
-| **Tools** | Matrix42, Intune, Exchange Online, DHCP, print servers |
-| **At home** | Apple Home, Home Assistant in Docker, Matter, UGREEN NAS |
-| **Education** | Swiss Federal VET Diploma (EFZ), July 2026 |
-| **Languages** | German (native), Turkish (very good), English (B2) |
-| **Location** | Lenzburg, Switzerland |
+<table>
+  <tr><td><b>At work</b></td><td>Service desk, Windows 11 rollout, IT training for employees</td></tr>
+  <tr><td><b>Tools</b></td><td>Matrix42, Intune, Exchange Online, DHCP, print servers</td></tr>
+  <tr><td><b>At home</b></td><td>Apple Home, Home Assistant in Docker, Matter, UGREEN NAS</td></tr>
+  <tr><td><b>Education</b></td><td>Swiss Federal VET Diploma (EFZ), July 2026</td></tr>
+  <tr><td><b>Languages</b></td><td>German (native), Turkish (very good), English (B2)</td></tr>
+  <tr><td><b>Location</b></td><td>Lenzburg, Switzerland</td></tr>
+</table>
 
 ### Projects
 
